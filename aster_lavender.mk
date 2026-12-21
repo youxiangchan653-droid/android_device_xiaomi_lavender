@@ -15,11 +15,11 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 # Inherit from lavender device
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
-PRODUCT_BRAND := Xiaomi
+PRODUCT_BRAND := AsterTech
 PRODUCT_DEVICE := lavender
-PRODUCT_MANUFACTURER := Xiaomi
-PRODUCT_NAME := lineage_lavender
-PRODUCT_MODEL := Redmi Note 7
+PRODUCT_MANUFACTURER := AsterTech
+PRODUCT_NAME := aster_lavender
+PRODUCT_MODEL := Aster OS - Redmi Note 7
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
